@@ -12,7 +12,6 @@ import { IoClose } from "react-icons/io5";
 import { FaChevronDown } from "react-icons/fa";
 
 import logo from "../../assets/logo.png";
-import logoWhite from "../../assets/logo-white.png";
 
 function Navbar() {
 
@@ -128,7 +127,7 @@ function Navbar() {
         >
 
           <img
-            src={scrolled ? logo : logoWhite}
+            src={logo}
             alt="Darshikha Infrastructure Logo"
           />
 

@@ -16,7 +16,7 @@ import {
   FaArrowUp,
 } from "react-icons/fa";
 
-import logoWhite from "../../assets/logo-white.png";
+import logo from "../../assets/logo.png";
 import iso9001 from "../../assets/iso-9001.png";
 import iso14001 from "../../assets/iso-14001.png";
 import iso45001 from "../../assets/iso-45001.png";
@@ -105,7 +105,7 @@ function Footer() {
         <div className="footer-about">
 
           <img
-            src={logoWhite}
+            src={logo}
             alt="Darshikha Infrastructure Logo"
           />
 
