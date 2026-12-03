@@ -68,33 +68,24 @@ body{
 
     justify-self:start;
     display:inline-block;
-    background:rgba(255,255,255,.96);
-    padding:6px 12px;
-    border-radius:10px;
-    box-shadow:0 4px 18px rgba(0,0,0,.25);
-    transition:.35s;
 
-}
-
-.navbar.scrolled .logo{
-    background:transparent;
-    padding:0;
-    box-shadow:none;
 }
 
 .logo img{
 
-    height:64px;
+    height:70px;
     width:auto;
     object-fit:contain;
     display:block;
+    filter:drop-shadow(0 0 1.5px rgba(255,255,255,.55)) drop-shadow(0 2px 6px rgba(0,0,0,.35));
     transition:.3s;
 
 }
 
 .navbar.scrolled .logo img{
-    height:58px;
+    height:62px;
     width:auto;
+    filter:none;
 }
 
 /*==========================================
@@ -531,14 +522,9 @@ body{
 
 }
 
-.logo{
-    padding:4px 8px;
-    border-radius:8px;
-}
-
 .logo img{
 
-    height:50px;
+    height:54px;
     width:auto;
     object-fit:contain;
 
