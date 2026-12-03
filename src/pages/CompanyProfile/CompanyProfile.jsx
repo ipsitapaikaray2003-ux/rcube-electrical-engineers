@@ -27,8 +27,8 @@ function CompanyProfile() {
           <h1>Company Profile</h1>
 
           <p>
-            Delivering innovative electrical engineering solutions with
-            quality, safety and excellence.
+            Delivering innovative MEP (Mechanical, Electrical, Plumbing) and Low
+            Voltage Engineering Solutions with quality, safety and excellence.
           </p>
 
         </div>
