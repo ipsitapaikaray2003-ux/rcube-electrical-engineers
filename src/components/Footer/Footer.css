@@ -555,14 +555,16 @@
     max-width:1300px;
     margin:auto;
     display:flex;
-    justify-content:space-between;
+    flex-direction:column;
+    justify-content:center;
     align-items:center;
-    gap:40px;
-    flex-wrap:wrap;
+    text-align:center;
+    gap:28px;
 }
 
 .footer-iso-intro{
-    max-width:440px;
+    max-width:680px;
+    text-align:center;
 }
 
 .footer-iso-intro .iso-tag{
@@ -592,9 +594,11 @@
 
 .footer-iso-badges{
     display:flex;
+    justify-content:center;
     gap:22px;
     align-items:center;
     flex-wrap:wrap;
+    width:100%;
 }
 
 .footer-iso-item{
@@ -759,8 +763,8 @@
 
     .footer-iso-container{
         flex-direction:column;
-        align-items:flex-start;
-        gap:25px;
+        align-items:center;
+        gap:24px;
     }
 
     .footer-iso-badges{
