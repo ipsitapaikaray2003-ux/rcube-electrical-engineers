@@ -38,7 +38,9 @@
 }
 
 .core-overlay h1{
+    color:#fff;
     font-size:60px;
+    line-height:1.2;
     margin:20px 0;
     font-weight:700;
 }

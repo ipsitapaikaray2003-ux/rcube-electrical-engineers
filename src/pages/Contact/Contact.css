@@ -37,7 +37,9 @@
 }
 
 .hero-overlay h1{
+    color:#fff;
     font-size:58px;
+    line-height:1.2;
     margin:18px 0;
 }
 
