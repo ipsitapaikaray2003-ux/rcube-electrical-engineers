@@ -82,10 +82,12 @@ project with integrity, innovation and customer commitment.
 <p>
 
 Ravi Rathod is an Electrical Engineer with over 15 years of
-experience in the MEP industry. He founded Darshikha Infrastructure
-Pvt Ltd in 2021 with a vision to provide efficient, safe and
-cost-effective engineering solutions for commercial, industrial
-and infrastructure projects.
+experience in the MEP industry. He founded Rcube Electrical &amp;
+Engineers in 2021 and Darshikha Infrastructure Private Limited in
+2024, with Rcube Electrical &amp; Engineers now merged into
+Darshikha Infrastructure Private Limited to deliver efficient,
+safe and cost-effective engineering solutions for commercial,
+industrial and infrastructure projects.
 
 </p>
 
