@@ -13,6 +13,7 @@ import {
   FaEnvelope,
   FaMapMarkerAlt,
   FaWhatsapp,
+  FaLinkedinIn,
   FaArrowUp,
 } from "react-icons/fa";
 
@@ -135,6 +136,15 @@ function Footer() {
             </a>
 
             <a
+              href="https://www.linkedin.com/company/darshikha-infrastructure-private-limited/"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="LinkedIn"
+            >
+              <FaLinkedinIn />
+            </a>
+
+            <a
               href="https://maps.google.com/?q=7-3/1A/303,+3rd+Floor,+Shivam+Elite,+Chevella+Road,+Rajendra+Nagar,+Above+Union+Bank+of+India,+Suncity,+Bandlaguda+Jagir,+Hyderabad,+Telangana+500091"
               target="_blank"
               rel="noopener noreferrer"
@@ -217,6 +227,18 @@ function Footer() {
             <FaWhatsapp />
 
             <span>WhatsApp</span>
+
+          </a>
+
+          <a
+            href="https://www.linkedin.com/company/darshikha-infrastructure-private-limited/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+
+            <FaLinkedinIn />
+
+            <span>LinkedIn</span>
 
           </a>
 

@@ -370,6 +370,20 @@
 
 }
 
+.contact-icon.linkedin{
+
+    background:#0A66C2;
+
+}
+
+.contact-item:hover .contact-icon.linkedin{
+
+    background:#0A66C2;
+
+    color:#fff;
+
+}
+
 /* ==========================================
         TEXT
 ========================================= */

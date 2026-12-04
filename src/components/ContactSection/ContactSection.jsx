@@ -5,6 +5,7 @@ import {
   FaEnvelope,
   FaMapMarkerAlt,
   FaWhatsapp,
+  FaLinkedinIn,
   FaClock,
   FaArrowRight,
 } from "react-icons/fa";
@@ -108,6 +109,24 @@ function ContactSection() {
               <div className="contact-text">
                 <span>WhatsApp</span>
                 <h4>Chat With Our Team</h4>
+              </div>
+            </a>
+
+            {/* ================= LINKEDIN ================= */}
+
+            <a
+              href="https://www.linkedin.com/company/darshikha-infrastructure-private-limited/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="contact-item"
+            >
+              <div className="contact-icon linkedin">
+                <FaLinkedinIn />
+              </div>
+
+              <div className="contact-text">
+                <span>LinkedIn</span>
+                <h4>Darshikha Infrastructure Pvt Ltd</h4>
               </div>
             </a>
 
