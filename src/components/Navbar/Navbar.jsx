@@ -11,7 +11,7 @@ import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import { IoClose } from "react-icons/io5";
 import { FaChevronDown } from "react-icons/fa";
 
-import logo from "../../assets/logo.png";
+import logoMark from "../../assets/logo-mark.png";
 
 function Navbar() {
 
@@ -127,9 +127,15 @@ function Navbar() {
         >
 
           <img
-            src={logo}
+            src={logoMark}
             alt="Darshikha Infrastructure Logo"
           />
+
+          <div className="logo-text">
+            <span className="logo-title">DARSHIKHA</span>
+            <span className="logo-subtitle">INFRASTRUCTURE PRIVATE LIMITED</span>
+            <span className="logo-tagline">Powering Infrastructure. Energizing Future.</span>
+          </div>
 
         </NavLink>
 

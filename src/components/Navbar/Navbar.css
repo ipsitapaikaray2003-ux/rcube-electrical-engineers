@@ -54,7 +54,9 @@ body{
 
     display:grid;
 
-    grid-template-columns:180px 1fr 180px;
+    grid-template-columns:auto 1fr;
+
+    gap:30px;
 
     align-items:center;
 
@@ -67,25 +69,75 @@ body{
 .logo{
 
     justify-self:start;
-    display:inline-block;
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
 
 }
 
 .logo img{
 
-    height:70px;
+    height:56px;
     width:auto;
     object-fit:contain;
     display:block;
-    filter:drop-shadow(0 0 1.5px rgba(255,255,255,.55)) drop-shadow(0 2px 6px rgba(0,0,0,.35));
+    filter:drop-shadow(0 0 1px rgba(255,255,255,.45)) drop-shadow(0 2px 6px rgba(0,0,0,.35));
     transition:.3s;
 
 }
 
 .navbar.scrolled .logo img{
-    height:62px;
+    height:50px;
     width:auto;
     filter:none;
+}
+
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    text-align:left;
+    line-height:1.15;
+}
+
+.logo-title{
+    font-size:19px;
+    font-weight:800;
+    letter-spacing:2px;
+    color:#ffffff;
+    transition:.3s;
+}
+
+.logo-subtitle{
+    font-size:9px;
+    font-weight:600;
+    letter-spacing:1.4px;
+    color:#C8A46A;
+    margin-top:2px;
+    white-space:nowrap;
+    transition:.3s;
+}
+
+.logo-tagline{
+    font-size:10.5px;
+    font-style:italic;
+    font-family:Georgia,serif;
+    color:#e2e8f0;
+    margin-top:2px;
+    white-space:nowrap;
+    transition:.3s;
+}
+
+.navbar.scrolled .logo-title{
+    color:#14223f;
+}
+
+.navbar.scrolled .logo-subtitle{
+    color:#9a7328;
+}
+
+.navbar.scrolled .logo-tagline{
+    color:#374151;
 }
 
 /*==========================================
@@ -98,11 +150,11 @@ body{
 
     display:flex;
 
-    justify-content:center;
+    justify-content:flex-end;
 
     align-items:center;
 
-    gap:40px;
+    gap:32px;
 
 }
 
@@ -326,6 +378,23 @@ body{
         RESPONSIVE
 ==========================================*/
 
+@media (max-width:1180px){
+    .nav-links{
+        gap:22px;
+    }
+    .logo-title{
+        font-size:17px;
+        letter-spacing:1.6px;
+    }
+    .logo-subtitle{
+        font-size:8px;
+        letter-spacing:1.1px;
+    }
+    .logo-tagline{
+        font-size:9.5px;
+    }
+}
+
 @media (max-width:991px){
 
 .nav-container{
@@ -538,12 +607,30 @@ body{
 
 }
 
+.logo{
+    gap:8px;
+}
+
 .logo img{
 
-    height:54px;
+    height:44px;
     width:auto;
     object-fit:contain;
 
+}
+
+.logo-title{
+    font-size:16px;
+    letter-spacing:1.3px;
+}
+
+.logo-subtitle{
+    font-size:7.5px;
+    letter-spacing:0.8px;
+}
+
+.logo-tagline{
+    font-size:8.5px;
 }
 
 }

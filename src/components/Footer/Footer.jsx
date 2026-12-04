@@ -16,7 +16,7 @@ import {
   FaArrowUp,
 } from "react-icons/fa";
 
-import logo from "../../assets/logo.png";
+import logoMark from "../../assets/logo-mark.png";
 import iso9001 from "../../assets/iso-9001.png";
 import iso14001 from "../../assets/iso-14001.png";
 import iso45001 from "../../assets/iso-45001.png";
@@ -104,10 +104,17 @@ function Footer() {
 
         <div className="footer-about">
 
-          <img
-            src={logo}
-            alt="Darshikha Infrastructure Logo"
-          />
+          <div className="footer-brand">
+            <img
+              src={logoMark}
+              alt="Darshikha Infrastructure Logo"
+            />
+            <div className="footer-brand-text">
+              <span className="footer-brand-title">DARSHIKHA</span>
+              <span className="footer-brand-subtitle">INFRASTRUCTURE PRIVATE LIMITED</span>
+              <span className="footer-brand-tagline">Powering Infrastructure. Energizing Future.</span>
+            </div>
+          </div>
 
           <p>
             Darshikha Infrastructure Pvt Ltd provides complete
