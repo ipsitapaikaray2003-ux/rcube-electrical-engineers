@@ -330,6 +330,18 @@ body{
 
 }
 
+.desktop-quote{
+    justify-self:end;
+    text-decoration:none;
+    display:inline-block;
+}
+
+@media (min-width:992px){
+    .quote-item{
+        display:none;
+    }
+}
+
 .quote-btn{
 
     background:#C8A46A;
@@ -383,7 +395,7 @@ body{
 
 @media (max-width:1180px){
     .nav-container{
-        grid-template-columns:205px 1fr 120px;
+        grid-template-columns:205px 1fr 165px;
     }
     .nav-links{
         gap:22px;
@@ -579,8 +591,13 @@ body{
 
 .quote-item{
 
+    display:block;
     width:100%;
 
+}
+
+.desktop-quote{
+    display:none;
 }
 
 .quote-btn{

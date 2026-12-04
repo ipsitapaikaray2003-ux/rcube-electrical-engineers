@@ -293,6 +293,16 @@ function Navbar() {
 </li>
         </ul>
 
+        {/* ================= DESKTOP GET QUOTE ================= */}
+
+        <NavLink
+          to="/quote-request"
+          className="quote-btn desktop-quote"
+          onClick={closeMenu}
+        >
+          Get Quote
+        </NavLink>
+
         {/* ================= MOBILE BUTTON ================= */}
 
         <button
