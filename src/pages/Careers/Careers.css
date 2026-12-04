@@ -1183,6 +1183,30 @@ body{
 
 }
 
+.career-email-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:6px;
+
+}
+
+.career-email-list a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+.career-email-list a:hover{
+
+    text-decoration:underline;
+
+}
+
 /* ==========================================
             RESPONSIVE
 ========================================== */

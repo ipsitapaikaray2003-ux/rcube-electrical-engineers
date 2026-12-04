@@ -105,10 +105,7 @@ function Support() {
 
               {/* Email */}
 
-              <a
-                href="mailto:info@darshikha.com"
-                className="support-contact-card"
-              >
+              <div className="support-contact-card">
 
                 <div className="support-icon">
 
@@ -120,13 +117,16 @@ function Support() {
 
                   <h3>Email Support</h3>
 
-                  <p>info@darshikha.com</p>
+                  <p className="support-email-list">
+                    <a href="mailto:info@darshikha.com">info@darshikha.com</a>
+                    <a href="mailto:sales@darshikha.com">sales@darshikha.com</a>
+                  </p>
 
                   <small>Reply Within 2 Hours</small>
 
                 </div>
 
-              </a>
+              </div>
 
               {/* ================= WHATSAPP ================= */}
 

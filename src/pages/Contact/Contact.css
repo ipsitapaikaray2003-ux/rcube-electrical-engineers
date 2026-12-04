@@ -145,6 +145,22 @@
     line-height:1.8;
 }
 
+.contact-email-list{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+
+.contact-email-list a{
+    color:inherit;
+    text-decoration:none;
+    transition:.25s;
+}
+
+.contact-email-list a:hover{
+    color:#C8A46A;
+}
+
 .contact-card span{
     color:#999;
     margin-top:6px;

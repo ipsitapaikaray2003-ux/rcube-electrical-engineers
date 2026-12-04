@@ -541,16 +541,16 @@ function Careers() {
 
           <div className="career-contact-grid">
 
-            <a
-              href="mailto:info@darshikha.com"
-              className="career-contact-card"
-            >
+            <div className="career-contact-card">
 
               <h3>Email HR</h3>
 
-              <p>info@darshikha.com</p>
+              <p className="career-email-list">
+                <a href="mailto:info@darshikha.com">info@darshikha.com</a>
+                <a href="mailto:sales@darshikha.com">sales@darshikha.com</a>
+              </p>
 
-            </a>
+            </div>
 
             <a
               href="tel:+919108146948"

@@ -182,10 +182,7 @@ function QuoteRequest()  {
 
             </a>
 
-            <a
-              href="mailto:info@darshikha.com"
-              className="contact-card"
-            >
+            <div className="contact-card">
 
               <div className="contact-icon">
                 ✉
@@ -195,11 +192,14 @@ function QuoteRequest()  {
 
                 <h3>Email</h3>
 
-                <p>info@darshikha.com</p>
+                <p className="quote-email-list">
+                  <a href="mailto:info@darshikha.com">info@darshikha.com</a>
+                  <a href="mailto:sales@darshikha.com">sales@darshikha.com</a>
+                </p>
 
               </div>
 
-            </a>
+            </div>
 
             <a
               href="https://wa.me/919108146948?text=Hello%20Darshikha%20Infrastructure%2C%20I%20would%20like%20to%20request%20a%20quotation%20for%20my%20project."

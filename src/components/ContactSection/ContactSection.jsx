@@ -80,19 +80,19 @@ function ContactSection() {
 
             {/* ================= EMAIL ================= */}
 
-            <a
-              href="mailto:info@darshikha.com"
-              className="contact-item"
-            >
+            <div className="contact-item">
               <div className="contact-icon">
                 <FaEnvelope />
               </div>
 
               <div className="contact-text">
                 <span>Email Us</span>
-                <h4>info@darshikha.com</h4>
+                <div className="contact-email-links">
+                  <a href="mailto:info@darshikha.com">info@darshikha.com</a>
+                  <a href="mailto:sales@darshikha.com">sales@darshikha.com</a>
+                </div>
               </div>
-            </a>
+            </div>
 
             {/* ================= WHATSAPP ================= */}
 

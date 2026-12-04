@@ -673,3 +673,30 @@ body{
 }
 
 }
+
+
+.quote-email-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:4px;
+
+}
+
+.quote-email-list a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+    transition:.25s;
+
+}
+
+.quote-email-list a:hover{
+
+    color:#C8A46A;
+
+}

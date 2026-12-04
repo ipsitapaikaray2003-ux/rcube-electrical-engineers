@@ -250,6 +250,14 @@ function Footer() {
 
           </a>
 
+          <a href="mailto:sales@darshikha.com">
+
+            <FaEnvelope />
+
+            <span>sales@darshikha.com</span>
+
+          </a>
+
           <a
             href="https://maps.google.com/?q=7-3/1A/303,+3rd+Floor,+Shivam+Elite,+Chevella+Road,+Rajendra+Nagar,+Above+Union+Bank+of+India,+Suncity,+Bandlaguda+Jagir,+Hyderabad,+Telangana+500091"
             target="_blank"

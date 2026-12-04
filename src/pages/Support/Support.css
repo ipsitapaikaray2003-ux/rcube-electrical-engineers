@@ -349,6 +349,30 @@ body{
     color:#6B7280;
 
 }
+
+.support-email-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:3px;
+
+}
+
+.support-email-list a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+.support-email-list a:hover{
+
+    text-decoration:underline;
+
+}
 /* ==========================================
         RIGHT PANEL
 ========================================== */

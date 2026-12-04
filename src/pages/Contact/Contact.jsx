@@ -73,10 +73,7 @@ function Contact() {
 
           </a>
 
-          <a
-            href="mailto:info@darshikha.com"
-            className="contact-card"
-          >
+          <div className="contact-card">
 
             <div className="card-icon">
 
@@ -86,9 +83,12 @@ function Contact() {
 
             <h3>Email</h3>
 
-            <p>info@darshikha.com</p>
+            <p className="contact-email-list">
+              <a href="mailto:info@darshikha.com">info@darshikha.com</a>
+              <a href="mailto:sales@darshikha.com">sales@darshikha.com</a>
+            </p>
 
-          </a>
+          </div>
 
           <a
             href="https://maps.google.com/?q=7-3/1A/303,+3rd+Floor,+Shivam+Elite,+Chevella+Road,+Rajendra+Nagar,+Above+Union+Bank+of+India,+Suncity,+Bandlaguda+Jagir,+Hyderabad,+Telangana+500091"
