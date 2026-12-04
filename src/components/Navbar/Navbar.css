@@ -54,9 +54,9 @@ body{
 
     display:grid;
 
-    grid-template-columns:auto 1fr;
+    grid-template-columns:230px 1fr 230px;
 
-    gap:30px;
+    gap:20px;
 
     align-items:center;
 
@@ -153,7 +153,7 @@ body{
 
     display:flex;
 
-    justify-content:flex-end;
+    justify-content:center;
 
     align-items:center;
 
@@ -382,6 +382,9 @@ body{
 ==========================================*/
 
 @media (max-width:1180px){
+    .nav-container{
+        grid-template-columns:205px 1fr 120px;
+    }
     .nav-links{
         gap:22px;
     }
